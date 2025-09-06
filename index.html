@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swachh Bharat Abhiyan - Clean India Mission</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="https://upload.wikimedia.org/wikipedia/en/6/6c/Swachh_Bharat_Mission_logo.png" alt="Swachh Bharat Logo">
+                <span>Swachh Bharat</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#contribute" class="nav-link">Contribute</a></li>
+                <li><a href="#quiz" class="nav-link">Quiz</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content" data-aos="fade-up">
+            <div class="hero-logo">
+                <img src="https://upload.wikimedia.org/wikipedia/en/6/6c/Swachh_Bharat_Mission_logo.png" alt="Swachh Bharat Logo">
+            </div>
+            <h1 class="hero-title">Swachh Bharat Abhiyan</h1>
+            <p class="hero-subtitle">Ek Kadam Swachhata Ki Ore</p>
+            <p class="hero-description">Join the Clean India Mission and help build a cleaner, greener, and healthier India for future generations.</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="scrollToSection('contribute')">Join the Mission</button>
+                <button class="btn btn-secondary" onclick="scrollToSection('about')">Learn More</button>
+            </div>
+        </div>
+        <div class="hero-image" data-aos="fade-left">
+            <img src="https://images.unsplash.com/photo-1611273426858-450d8e3c9fce?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Clean India">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">About Swachh Bharat Mission</h2>
+            
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-right">
+                    <h3>Brief History</h3>
+                    <p>Launched on October 2, 2014, by Prime Minister Narendra Modi, the Swachh Bharat Abhiyan is a nationwide cleanliness campaign that aims to clean the streets, roads, and infrastructure of India's cities, towns, and rural areas.</p>
+                    
+                    <h3>Our Objectives</h3>
+                    <ul class="objectives-list">
+                        <li><i class="fas fa-check-circle"></i> Eliminate open defecation</li>
+                        <li><i class="fas fa-check-circle"></i> Convert insanitary toilets to pour flush toilets</li>
+                        <li><i class="fas fa-check-circle"></i> Eradicate manual scavenging</li>
+                        <li><i class="fas fa-check-circle"></i> Modern and scientific municipal solid waste management</li>
+                        <li><i class="fas fa-check-circle"></i> Bring about behavioral change regarding healthy sanitation practices</li>
+                        <li><i class="fas fa-check-circle"></i> Generate awareness about sanitation and its linkage with public health</li>
+                    </ul>
+                </div>
+                
+                <div class="achievements" data-aos="fade-left">
+                    <h3>Key Achievements</h3>
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-number">10 Crore+</div>
+                            <div class="stat-label">Toilets Built</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">6 Lakh+</div>
+                            <div class="stat-label">Villages Declared ODF</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">100%</div>
+                            <div class="stat-label">Rural Sanitation Coverage</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">4000+</div>
+                            <div class="stat-label">Cities Covered</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How You Can Help Section -->
+    <section id="contribute" class="contribute">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">How You Can Help</h2>
+            
+            <div class="contribute-content">
+                <div class="contribute-cards">
+                    <div class="contribute-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="card-icon">
+                            <i class="fas fa-hands-helping"></i>
+                        </div>
+                        <h3>Volunteer Programs</h3>
+                        <p>Join local cleanup drives, awareness campaigns, and community programs to make a direct impact in your area.</p>
+                        <button class="card-btn">Join Now</button>
+                    </div>
+                    
+                    <div class="contribute-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="card-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h3>Daily Tips</h3>
+                        <p>Adopt simple daily practices that contribute to cleanliness and sanitation in your home and community.</p>
+                        <button class="card-btn" onclick="showTips()">View Tips</button>
+                    </div>
+                    
+                    <div class="contribute-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="card-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h3>Take the Pledge</h3>
+                        <p>Commit to keeping your surroundings clean and inspire others to join the Swachh Bharat mission.</p>
+                        <button class="card-btn" onclick="showPledgeForm()">Take Pledge</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Tips Modal -->
+            <div id="tipsModal" class="modal">
+                <div class="modal-content">
+                    <span class="close" onclick="closeModal('tipsModal')">&times;</span>
+                    <h3>Daily Cleanliness Tips</h3>
+                    <div id="tips-container">
+                        <!-- Tips will be populated by JavaScript -->
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Pledge Modal -->
+            <div id="pledgeModal" class="modal">
+                <div class="modal-content">
+                    <span class="close" onclick="closeModal('pledgeModal')">&times;</span>
+                    <h3>Take the Swachh Bharat Pledge</h3>
+                    <form id="pledgeForm">
+                        <div class="form-group">
+                            <label for="fullName">Full Name:</label>
+                            <input type="text" id="fullName" name="fullName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="city">City:</label>
+                            <input type="text" id="city" name="city" required>
+                        </div>
+                        <div class="pledge-text">
+                            <p><strong>I pledge that:</strong></p>
+                            <ul>
+                                <li>I will devote 100 hours a year for cleanliness</li>
+                                <li>I will not litter or let others litter</li>
+                                <li>I will initiate the quest for cleanliness with myself</li>
+                                <li>I will inspire others to maintain cleanliness</li>
+                            </ul>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Take Pledge</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Before & After Gallery</h2>
+            
+            <div class="gallery-slider" data-aos="fade-up">
+                <div class="slider-container">
+                    <div class="slide active">
+                        <div class="before-after">
+                            <div class="image-container">
+                                <h4>Before</h4>
+                                <img src="https://images.unsplash.com/photo-1611273426858-450d8e3c9fce?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Before cleanup">
+                            </div>
+                            <div class="image-container">
+                                <h4>After</h4>
+                                <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="After cleanup">
+                            </div>
+                        </div>
+                        <p class="slide-caption">Mumbai Beach Cleanup Drive - Transforming polluted beaches into pristine coastlines</p>
+                    </div>
+                    
+                    <div class="slide">
+                        <div class="before-after">
+                            <div class="image-container">
+                                <h4>Before</h4>
+                                <img src="https://images.unsplash.com/photo-1583947215259-38e31be8751f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Before cleanup">
+                            </div>
+                            <div class="image-container">
+                                <h4>After</h4>
+                                <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="After cleanup">
+                            </div>
+                        </div>
+                        <p class="slide-caption">Delhi Street Transformation - From littered streets to clean public spaces</p>
+                    </div>
+                    
+                    <div class="slide">
+                        <div class="before-after">
+                            <div class="image-container">
+                                <h4>Before</h4>
+                                <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Before cleanup">
+                            </div>
+                            <div class="image-container">
+                                <h4>After</h4>
+                                <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="After cleanup">
+                            </div>
+                        </div>
+                        <p class="slide-caption">Rural Village Sanitation - Building toilets and improving rural hygiene</p>
+                    </div>
+                </div>
+                
+                <button class="slider-btn prev" onclick="changeSlide(-1)">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="slider-btn next" onclick="changeSlide(1)">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+                
+                <div class="slider-dots">
+                    <span class="dot active" onclick="currentSlide(1)"></span>
+                    <span class="dot" onclick="currentSlide(2)"></span>
+                    <span class="dot" onclick="currentSlide(3)"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiz Section -->
+    <section id="quiz" class="quiz">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Cleanliness Knowledge Quiz</h2>
+            
+            <div class="quiz-container" data-aos="fade-up">
+                <div id="quiz-content">
+                    <div class="question-counter">
+                        <span id="currentQuestion">1</span> of <span id="totalQuestions">5</span>
+                    </div>
+                    
+                    <div class="question">
+                        <h3 id="questionText">What does ODF stand for in the context of Swachh Bharat?</h3>
+                    </div>
+                    
+                    <div class="answers">
+                        <button class="answer-btn" onclick="selectAnswer(0)">Open Defecation Free</button>
+                        <button class="answer-btn" onclick="selectAnswer(1)">Outdoor Drainage Facility</button>
+                        <button class="answer-btn" onclick="selectAnswer(2)">Organized Development Fund</button>
+                        <button class="answer-btn" onclick="selectAnswer(3)">Official Disposal Facility</button>
+                    </div>
+                    
+                    <div class="quiz-navigation">
+                        <button id="nextBtn" class="btn btn-primary" onclick="nextQuestion()" disabled>Next Question</button>
+                    </div>
+                </div>
+                
+                <div id="quiz-result" class="quiz-result" style="display: none;">
+                    <h3>Quiz Complete!</h3>
+                    <div class="score">
+                        <span id="finalScore">0</span> out of 5
+                    </div>
+                    <p id="scoreMessage"></p>
+                    <button class="btn btn-primary" onclick="restartQuiz()">Retake Quiz</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Tips Section -->
+    <section class="live-tips">
+        <div class="container">
+            <div class="tips-display" data-aos="fade-up">
+                <h3>💡 Daily Tip:</h3>
+                <p id="rotateTip">Use a cloth bag instead of plastic bags when shopping to reduce plastic waste.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section" data-aos="fade-up">
+                    <h3>Swachh Bharat Abhiyan</h3>
+                    <p>Building a cleaner, greener India for future generations through collective action and awareness.</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/SwachhBharatAbhiyan" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="https://twitter.com/SwachhBharat" target="_blank"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/swachhbharatmission/" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.youtube.com/channel/UCkBgdwJqWON3Z_iKbhbMjJg" target="_blank"><i class="fab fa-youtube"></i></a>
+                    </div>
+                    
+                    <div class="share-section" style="margin-top: 20px;">
+                        <h4 style="margin-bottom: 15px; color: #c8e6c9;">Share this Mission:</h4>
+                        <div class="share-buttons">
+                            <button class="share-btn share-facebook" onclick="shareOnFacebook()">
+                                <i class="fab fa-facebook"></i> Share
+                            </button>
+                            <button class="share-btn share-twitter" onclick="shareOnTwitter()">
+                                <i class="fab fa-twitter"></i> Tweet
+                            </button>
+                            <button class="share-btn share-whatsapp" onclick="shareOnWhatsApp()">
+                                <i class="fab fa-whatsapp"></i> WhatsApp
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-section" data-aos="fade-up" data-aos-delay="100">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contribute">Contribute</a></li>
+                        <li><a href="#quiz">Quiz</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section" data-aos="fade-up" data-aos-delay="200">
+                    <h3>Contact & Report</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-phone"></i> 1800-11-3456</p>
+                        <p><i class="fas fa-envelope"></i> info@swachhbharat.gov.in</p>
+                        <p><i class="fas fa-map-marker-alt"></i> New Delhi, India</p>
+                    </div>
+                    <button class="btn btn-secondary contact-btn" onclick="showContactForm()" style="margin-top: 15px; padding: 10px 20px; font-size: 0.9rem;">
+                        <i class="fas fa-envelope"></i> Send Message
+                    </button>
+                </div>
+                
+                <div class="footer-section" data-aos="fade-up" data-aos-delay="300">
+                    <h3>Government Links</h3>
+                    <ul>
+                        <li><a href="https://swachhbharat.mygov.in/">Official Website</a></li>
+                        <li><a href="https://www.india.gov.in/">India.gov.in</a></li>
+                        <li><a href="https://pmindia.gov.in/">PM India</a></li>
+                        <li><a href="https://www.mygov.in/">MyGov</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Swachh Bharat Abhiyan. All rights reserved. | Built with ❤️ for a cleaner India</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Contact Form Modal -->
+    <div id="contactModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('contactModal')">&times;</span>
+            <h3>Contact Swachh Bharat Mission</h3>
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="contactName">Your Name:</label>
+                    <input type="text" id="contactName" name="contactName" required>
+                </div>
+                <div class="form-group">
+                    <label for="contactEmail">Email Address:</label>
+                    <input type="email" id="contactEmail" name="contactEmail" required>
+                </div>
+                <div class="form-group">
+                    <label for="contactSubject">Subject:</label>
+                    <select id="contactSubject" name="contactSubject" required>
+                        <option value="">Select a topic...</option>
+                        <option value="volunteer">Volunteer Opportunity</option>
+                        <option value="complaint">Report an Issue</option>
+                        <option value="suggestion">Suggestion</option>
+                        <option value="information">Request Information</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="contactMessage">Message:</label>
+                    <textarea id="contactMessage" name="contactMessage" rows="5" required placeholder="Tell us how you want to contribute or what issue you'd like to report..."></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="contactLocation">Your City/Area:</label>
+                    <input type="text" id="contactLocation" name="contactLocation" placeholder="This helps us direct your message to the right team">
+                </div>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="api-client.js"></script>
+    <script src="script.js"></script>
+    <script src="custom.js"></script>
+</body>
+</html>
